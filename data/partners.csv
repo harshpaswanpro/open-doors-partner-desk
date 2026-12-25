@@ -1,0 +1,48 @@
+name,kind,relation,offer,ask
+Judge.me,Reviews,open,A happy review becomes a WhatsApp thank-you with the next product,Which message do your shops use today to ask for a review?
+Loox,Reviews,open,Photo reviews dropped into cart reminders,How do shops reuse customer photos outside the product page?
+Yotpo Reviews,Reviews,open,Star ratings shown inside WhatsApp product messages,Which channels do your Indian shops ask for most?
+Okendo,Reviews,open,Survey answers used to choose who gets which message,What do shops do with survey answers after they collect them?
+Stamped,Reviews,open,Review requests sent on WhatsApp after delivery,How many review requests are opened in India?
+Fera,Reviews,open,Review requests sent on WhatsApp after delivery,How many review requests are opened in India?
+Reviews.io,Reviews,open,Review requests sent on WhatsApp after delivery,How many review requests are opened in India?
+Ryviu,Reviews,open,Review requests sent on WhatsApp after delivery,How many review requests are opened in India?
+Smile,Loyalty,open,Points balance and reward reminders on WhatsApp,How do members find out they have points to spend?
+LoyaltyLion,Loyalty,open,Points balance and reward reminders on WhatsApp,How do members find out they have points to spend?
+BON Loyalty,Loyalty,open,Points balance and reward reminders on WhatsApp,How do members find out they have points to spend?
+Rise.ai,Loyalty,open,Gift card and store credit reminders before they expire,How much store credit expires unused?
+GoAffPro,Affiliates,open,Affiliates get order and payout updates on WhatsApp,How do affiliates hear about a new offer today?
+Swym Wishlist Plus,Wishlist,open,Back-in-stock and price-drop messages for wishlists,Which wishlist alert brings the most buyers back?
+Razorpay,Payments,open,A payment link inside the message that recovers a cart,What happens to a buyer whose payment fails?
+Juspay,Payments,open,A failed payment starts a friendly retry message,What happens to a buyer whose payment fails?
+Instamojo,Payments,open,A payment link inside the message that recovers a cart,What happens to a buyer whose payment fails?
+Shogun Page Builder,Page design,open,Landing pages with a WhatsApp chat start built in,What do shops do with visitors who leave a landing page?
+PageFly,Page design,open,Landing pages with a WhatsApp chat start built in,What do shops do with visitors who leave a landing page?
+GemPages,Page design,open,Landing pages with a WhatsApp chat start built in,What do shops do with visitors who leave a landing page?
+LayoutHub,Page design,open,Landing pages with a WhatsApp chat start built in,What do shops do with visitors who leave a landing page?
+Vitals,Bigger baskets,open,Bundle offers sent to buyers who left a cart,Which of your tools do Indian shops switch on first?
+Rebuy,Bigger baskets,open,Its product picks used inside WhatsApp messages,Where else would shops like to show your product picks?
+EasyGift,Bigger baskets,open,A free gift offer sent before the cart goes cold,How do shops tell buyers about a gift offer?
+Fast Bundle,Bigger baskets,open,Bundle offers sent to buyers who left a cart,How do shops tell past buyers about a bundle?
+Searchanise,Search,open,Follow-up on searches that found nothing,What do shops do with searches that find nothing?
+Boost Commerce,Search,open,Follow-up on searches that found nothing,What do shops do with searches that find nothing?
+Recharge,Subscriptions,open,Skip or renew a delivery by replying to a message,How many subscribers cancel because a renewal surprised them?
+Seal Subscriptions,Subscriptions,open,Skip or renew a delivery by replying to a message,How many subscribers cancel because a renewal surprised them?
+Tyslo EasySell,Cash on delivery,open,Every cash order confirmed on WhatsApp or by AI call before it ships,How many cash orders come back undelivered?
+Kiwi Sizing,Size guides,open,A size question answered on WhatsApp before the order,How many returns are about size?
+Globo Pre-Order,Pre-orders,open,Pre-order updates and payment reminders on WhatsApp,How do buyers hear that a pre-order is ready?
+ReturnGO,Returns,open,Return status and exchange offers on WhatsApp,How many returns turn into an exchange?
+AfterShip Returns Center,Returns,open,Return status and exchange offers on WhatsApp,How many returns turn into an exchange?
+Klaviyo,Email,both,Listed among BiteSpeed's integrations but also sells messaging,Where does your product stop and ours start?
+Omnisend,Email,both,Listed among BiteSpeed's integrations but also sells messaging,Where does your product stop and ours start?
+WebEngage,Messaging,rival,,
+MoEngage,Messaging,rival,,
+CleverTap,Messaging,rival,,
+PushOwl,Messaging,rival,,
+Wigzo,Messaging,rival,,
+Contlo,Messaging,rival,,
+LimeChat,Messaging,rival,,
+Tidio,Help desk,rival,,
+Gorgias,Help desk,rival,,
+BiteSpeed,Messaging,self,,
+Shopify,Platform,base,,
