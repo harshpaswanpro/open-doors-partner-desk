@@ -1,0 +1,12 @@
+# Every number here is a choice. Change it and run "opendoors report".
+first_month: "2022-11"     # most tools are tracked from here on
+last_month: "2026-11"
+meetings: 5                # how many partners there is time to approach
+one_per_kind: true         # five different kinds of partner, not five review apps
+smooth: 3                  # a count is the middle value of this many months, so one odd month cannot decide
+break_fall: 0.35           # a fall this big inside two months is a detector problem until someone checks
+break_rise: 0.60           # and so is a rise this big
+min_shops: 60              # fewer sites than this is too few to talk about
+test_from: ["2023-11", "2024-11", "2025-11"]   # pick then, look again a year later
+# The deal desk. None of these are BiteSpeed's figures: they are placeholders to replace with the real ones.
+deal: {hear: 0.10, reply: 0.08, close: 0.25, fee: 5000, stay: 12, margin: 0.70, setup: 60000, share: 0.20, share_months: 12}
