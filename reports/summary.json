@@ -1,0 +1,921 @@
+{
+ "last_month": "2026-11",
+ "tools": 46,
+ "open": 34,
+ "rivals": 9,
+ "shortlist": [
+  "Judge.me",
+  "Razorpay",
+  "GoAffPro",
+  "Smile",
+  "Swym Wishlist Plus"
+ ],
+ "partners": [
+  {
+   "name": "Shopify",
+   "kind": "Platform",
+   "relation": "base",
+   "shops": 45942,
+   "big": 40768,
+   "india_share": 0.1002,
+   "year_ago": 42637,
+   "warning": null
+  },
+  {
+   "name": "Judge.me",
+   "kind": "Reviews",
+   "relation": "open",
+   "shops": 18230,
+   "big": 16596,
+   "india_share": 0.1448,
+   "year_ago": 8375,
+   "warning": {
+    "month": "2026-01",
+    "was": 8551,
+    "now": 14882
+   },
+   "offer": "A happy review becomes a WhatsApp thank-you with the next product",
+   "ask": "Which message do your shops use today to ask for a review?",
+   "walk_away": 0.6726,
+   "deal": {
+    "signups": 36.5,
+    "partner": 437520.0,
+    "ours": 1033800.0
+   }
+  },
+  {
+   "name": "Razorpay",
+   "kind": "Payments",
+   "relation": "open",
+   "shops": 8955,
+   "big": 8162,
+   "india_share": 0.9564,
+   "year_ago": 7827,
+   "warning": null,
+   "offer": "A payment link inside the message that recovers a cart",
+   "ask": "What happens to a buyer whose payment fails?",
+   "walk_away": 0.6442,
+   "deal": {
+    "signups": 17.9,
+    "partner": 214920.0,
+    "ours": 477300.0
+   }
+  },
+  {
+   "name": "Klaviyo",
+   "kind": "Email",
+   "relation": "both",
+   "shops": 8291,
+   "big": 6779,
+   "india_share": 0.0552,
+   "year_ago": 9370,
+   "warning": null
+  },
+  {
+   "name": "PushOwl",
+   "kind": "Messaging",
+   "relation": "rival",
+   "shops": 2686,
+   "big": 2350,
+   "india_share": 0.0911,
+   "year_ago": 3366,
+   "warning": null
+  },
+  {
+   "name": "Wigzo",
+   "kind": "Messaging",
+   "relation": "rival",
+   "shops": 2389,
+   "big": 2346,
+   "india_share": 0.9905,
+   "year_ago": 1973,
+   "warning": null
+  },
+  {
+   "name": "GoAffPro",
+   "kind": "Affiliates",
+   "relation": "open",
+   "shops": 2048,
+   "big": 1752,
+   "india_share": 0.1167,
+   "year_ago": 2186,
+   "warning": null,
+   "offer": "Affiliates get order and payout updates on WhatsApp",
+   "ask": "How do affiliates hear about a new offer today?",
+   "walk_away": 0.4559,
+   "deal": {
+    "signups": 4.1,
+    "partner": 49152.0,
+    "ours": 62880.0
+   }
+  },
+  {
+   "name": "Omnisend",
+   "kind": "Email",
+   "relation": "both",
+   "shops": 1572,
+   "big": 1334,
+   "india_share": 0.0649,
+   "year_ago": 1911,
+   "warning": null
+  },
+  {
+   "name": "Yotpo Reviews",
+   "kind": "Reviews",
+   "relation": "open",
+   "shops": 1563,
+   "big": 1336,
+   "india_share": 0.0923,
+   "year_ago": 2098,
+   "warning": null,
+   "offer": "Star ratings shown inside WhatsApp product messages",
+   "ask": "Which channels do your Indian shops ask for most?",
+   "walk_away": 0.3801,
+   "deal": {
+    "signups": 3.1,
+    "partner": 37512.0,
+    "ours": 33780.0
+   }
+  },
+  {
+   "name": "Loox",
+   "kind": "Reviews",
+   "relation": "open",
+   "shops": 1479,
+   "big": 1238,
+   "india_share": 0.0716,
+   "year_ago": 1706,
+   "warning": null,
+   "offer": "Photo reviews dropped into cart reminders",
+   "ask": "How do shops reuse customer photos outside the product page?",
+   "walk_away": 0.3619,
+   "deal": {
+    "signups": 3.0,
+    "partner": 35496.0,
+    "ours": 28740.0
+   }
+  },
+  {
+   "name": "Tidio",
+   "kind": "Help desk",
+   "relation": "rival",
+   "shops": 1403,
+   "big": 1188,
+   "india_share": 0.0835,
+   "year_ago": 1978,
+   "warning": null
+  },
+  {
+   "name": "WebEngage",
+   "kind": "Messaging",
+   "relation": "rival",
+   "shops": 1239,
+   "big": 1108,
+   "india_share": 0.7958,
+   "year_ago": 1258,
+   "warning": null
+  },
+  {
+   "name": "Smile",
+   "kind": "Loyalty",
+   "relation": "open",
+   "shops": 1203,
+   "big": 1008,
+   "india_share": 0.0754,
+   "year_ago": 1466,
+   "warning": null,
+   "offer": "Points balance and reward reminders on WhatsApp",
+   "ask": "How do members find out they have points to spend?",
+   "walk_away": 0.2844,
+   "deal": {
+    "signups": 2.4,
+    "partner": 28872.0,
+    "ours": 12180.0
+   }
+  },
+  {
+   "name": "CleverTap",
+   "kind": "Messaging",
+   "relation": "rival",
+   "shops": 1021,
+   "big": 976,
+   "india_share": 0.5431,
+   "year_ago": 1048,
+   "warning": null
+  },
+  {
+   "name": "Swym Wishlist Plus",
+   "kind": "Wishlist",
+   "relation": "open",
+   "shops": 978,
+   "big": 866,
+   "india_share": 0.108,
+   "year_ago": 1210,
+   "warning": null,
+   "offer": "Back-in-stock and price-drop messages for wishlists",
+   "ask": "Which wishlist alert brings the most buyers back?",
+   "walk_away": 0.1888,
+   "deal": {
+    "signups": 2.0,
+    "partner": 23472.0,
+    "ours": -1320.0
+   }
+  },
+  {
+   "name": "Gorgias",
+   "kind": "Help desk",
+   "relation": "rival",
+   "shops": 912,
+   "big": 783,
+   "india_share": 0.0909,
+   "year_ago": 1049,
+   "warning": null
+  },
+  {
+   "name": "Vitals",
+   "kind": "Bigger baskets",
+   "relation": "open",
+   "shops": 780,
+   "big": 708,
+   "india_share": 0.1099,
+   "year_ago": 520,
+   "warning": null,
+   "offer": "Bundle offers sent to buyers who left a cart",
+   "ask": "Which of your tools do Indian shops switch on first?",
+   "walk_away": 0.059,
+   "deal": {
+    "signups": 1.6,
+    "partner": 18720.0,
+    "ours": -13200.0
+   }
+  },
+  {
+   "name": "MoEngage",
+   "kind": "Messaging",
+   "relation": "rival",
+   "shops": 719,
+   "big": 687,
+   "india_share": 0.4705,
+   "year_ago": 853,
+   "warning": null
+  },
+  {
+   "name": "Rebuy",
+   "kind": "Bigger baskets",
+   "relation": "open",
+   "shops": 698,
+   "big": 593,
+   "india_share": 0.0921,
+   "year_ago": 735,
+   "warning": null,
+   "offer": "Its product picks used inside WhatsApp messages",
+   "ask": "Where else would shops like to show your product picks?",
+   "walk_away": null,
+   "deal": {
+    "signups": 1.4,
+    "partner": 16752.0,
+    "ours": -18120.0
+   }
+  },
+  {
+   "name": "Okendo",
+   "kind": "Reviews",
+   "relation": "open",
+   "shops": 606,
+   "big": 521,
+   "india_share": 0.1013,
+   "year_ago": 634,
+   "warning": null,
+   "offer": "Survey answers used to choose who gets which message",
+   "ask": "What do shops do with survey answers after they collect them?",
+   "walk_away": null,
+   "deal": {
+    "signups": 1.2,
+    "partner": 14544.0,
+    "ours": -23640.0
+   }
+  },
+  {
+   "name": "Stamped",
+   "kind": "Reviews",
+   "relation": "open",
+   "shops": 538,
+   "big": 413,
+   "india_share": 0.0727,
+   "year_ago": 838,
+   "warning": null,
+   "offer": "Review requests sent on WhatsApp after delivery",
+   "ask": "How many review requests are opened in India?",
+   "walk_away": null,
+   "deal": {
+    "signups": 1.1,
+    "partner": 12912.0,
+    "ours": -27720.0
+   }
+  },
+  {
+   "name": "Recharge",
+   "kind": "Subscriptions",
+   "relation": "open",
+   "shops": 504,
+   "big": 380,
+   "india_share": 0.0666,
+   "year_ago": 624,
+   "warning": null,
+   "offer": "Skip or renew a delivery by replying to a message",
+   "ask": "How many subscribers cancel because a renewal surprised them?",
+   "walk_away": null,
+   "deal": {
+    "signups": 1.0,
+    "partner": 12096.0,
+    "ours": -29760.0
+   }
+  },
+  {
+   "name": "Searchanise",
+   "kind": "Search",
+   "relation": "open",
+   "shops": 494,
+   "big": 401,
+   "india_share": 0.0833,
+   "year_ago": 613,
+   "warning": null,
+   "offer": "Follow-up on searches that found nothing",
+   "ask": "What do shops do with searches that find nothing?",
+   "walk_away": null,
+   "deal": {
+    "signups": 1.0,
+    "partner": 11856.0,
+    "ours": -30360.0
+   }
+  },
+  {
+   "name": "Shogun Page Builder",
+   "kind": "Page design",
+   "relation": "open",
+   "shops": 493,
+   "big": 401,
+   "india_share": 0.0801,
+   "year_ago": 738,
+   "warning": null,
+   "offer": "Landing pages with a WhatsApp chat start built in",
+   "ask": "What do shops do with visitors who leave a landing page?",
+   "walk_away": null,
+   "deal": {
+    "signups": 1.0,
+    "partner": 11832.0,
+    "ours": -30420.0
+   }
+  },
+  {
+   "name": "Tyslo EasySell",
+   "kind": "Cash on delivery",
+   "relation": "open",
+   "shops": 489,
+   "big": 436,
+   "india_share": 0.1535,
+   "year_ago": 371,
+   "warning": null,
+   "offer": "Every cash order confirmed on WhatsApp or by AI call before it ships",
+   "ask": "How many cash orders come back undelivered?",
+   "walk_away": null,
+   "deal": {
+    "signups": 1.0,
+    "partner": 11736.0,
+    "ours": -30660.0
+   }
+  },
+  {
+   "name": "EasyGift",
+   "kind": "Bigger baskets",
+   "relation": "open",
+   "shops": 472,
+   "big": 385,
+   "india_share": 0.0667,
+   "year_ago": 515,
+   "warning": null,
+   "offer": "A free gift offer sent before the cart goes cold",
+   "ask": "How do shops tell buyers about a gift offer?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.9,
+    "partner": 11328.0,
+    "ours": -31680.0
+   }
+  },
+  {
+   "name": "Kiwi Sizing",
+   "kind": "Size guides",
+   "relation": "open",
+   "shops": 458,
+   "big": 411,
+   "india_share": 0.1246,
+   "year_ago": 698,
+   "warning": null,
+   "offer": "A size question answered on WhatsApp before the order",
+   "ask": "How many returns are about size?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.9,
+    "partner": 10992.0,
+    "ours": -32520.0
+   }
+  },
+  {
+   "name": "Seal Subscriptions",
+   "kind": "Subscriptions",
+   "relation": "open",
+   "shops": 353,
+   "big": 273,
+   "india_share": 0.0541,
+   "year_ago": 362,
+   "warning": null,
+   "offer": "Skip or renew a delivery by replying to a message",
+   "ask": "How many subscribers cancel because a renewal surprised them?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.7,
+    "partner": 8472.0,
+    "ours": -38820.0
+   }
+  },
+  {
+   "name": "PageFly",
+   "kind": "Page design",
+   "relation": "open",
+   "shops": 327,
+   "big": 277,
+   "india_share": 0.0749,
+   "year_ago": 568,
+   "warning": null,
+   "offer": "Landing pages with a WhatsApp chat start built in",
+   "ask": "What do shops do with visitors who leave a landing page?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.7,
+    "partner": 7848.0,
+    "ours": -40380.0
+   }
+  },
+  {
+   "name": "Ryviu",
+   "kind": "Reviews",
+   "relation": "open",
+   "shops": 305,
+   "big": 267,
+   "india_share": 0.142,
+   "year_ago": 428,
+   "warning": null,
+   "offer": "Review requests sent on WhatsApp after delivery",
+   "ask": "How many review requests are opened in India?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.6,
+    "partner": 7320.0,
+    "ours": -41700.0
+   }
+  },
+  {
+   "name": "Reviews.io",
+   "kind": "Reviews",
+   "relation": "open",
+   "shops": 266,
+   "big": 215,
+   "india_share": 0.0699,
+   "year_ago": 321,
+   "warning": null,
+   "offer": "Review requests sent on WhatsApp after delivery",
+   "ask": "How many review requests are opened in India?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.5,
+    "partner": 6384.0,
+    "ours": -44040.0
+   }
+  },
+  {
+   "name": "Fera",
+   "kind": "Reviews",
+   "relation": "open",
+   "shops": 239,
+   "big": 195,
+   "india_share": 0.0765,
+   "year_ago": 383,
+   "warning": null,
+   "offer": "Review requests sent on WhatsApp after delivery",
+   "ask": "How many review requests are opened in India?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.5,
+    "partner": 5736.0,
+    "ours": -45660.0
+   }
+  },
+  {
+   "name": "LoyaltyLion",
+   "kind": "Loyalty",
+   "relation": "open",
+   "shops": 217,
+   "big": 188,
+   "india_share": 0.0833,
+   "year_ago": 282,
+   "warning": null,
+   "offer": "Points balance and reward reminders on WhatsApp",
+   "ask": "How do members find out they have points to spend?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.4,
+    "partner": 5208.0,
+    "ours": -46980.0
+   }
+  },
+  {
+   "name": "Rise.ai",
+   "kind": "Loyalty",
+   "relation": "open",
+   "shops": 207,
+   "big": 173,
+   "india_share": 0.1056,
+   "year_ago": 250,
+   "warning": null,
+   "offer": "Gift card and store credit reminders before they expire",
+   "ask": "How much store credit expires unused?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.4,
+    "partner": 4968.0,
+    "ours": -47580.0
+   }
+  },
+  {
+   "name": "Globo Pre-Order",
+   "kind": "Pre-orders",
+   "relation": "open",
+   "shops": 200,
+   "big": 169,
+   "india_share": 0.056,
+   "year_ago": 247,
+   "warning": null,
+   "offer": "Pre-order updates and payment reminders on WhatsApp",
+   "ask": "How do buyers hear that a pre-order is ready?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.4,
+    "partner": 4800.0,
+    "ours": -48000.0
+   }
+  },
+  {
+   "name": "LimeChat",
+   "kind": "Messaging",
+   "relation": "rival",
+   "shops": 180,
+   "big": 179,
+   "india_share": 0.9474,
+   "year_ago": 198,
+   "warning": null
+  },
+  {
+   "name": "Contlo",
+   "kind": "Messaging",
+   "relation": "rival",
+   "shops": 160,
+   "big": 155,
+   "india_share": 0.8511,
+   "year_ago": 274,
+   "warning": null
+  },
+  {
+   "name": "LayoutHub",
+   "kind": "Page design",
+   "relation": "open",
+   "shops": 157,
+   "big": 137,
+   "india_share": 0.0857,
+   "year_ago": 221,
+   "warning": null,
+   "offer": "Landing pages with a WhatsApp chat start built in",
+   "ask": "What do shops do with visitors who leave a landing page?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.3,
+    "partner": 3768.0,
+    "ours": -50580.0
+   }
+  },
+  {
+   "name": "Boost Commerce",
+   "kind": "Search",
+   "relation": "open",
+   "shops": 146,
+   "big": 121,
+   "india_share": 0.0603,
+   "year_ago": 278,
+   "warning": null,
+   "offer": "Follow-up on searches that found nothing",
+   "ask": "What do shops do with searches that find nothing?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.3,
+    "partner": 3504.0,
+    "ours": -51240.0
+   }
+  },
+  {
+   "name": "Fast Bundle",
+   "kind": "Bigger baskets",
+   "relation": "open",
+   "shops": 124,
+   "big": 105,
+   "india_share": 0.0723,
+   "year_ago": 504,
+   "warning": {
+    "month": "2026-09",
+    "was": 485,
+    "now": 118
+   },
+   "offer": "Bundle offers sent to buyers who left a cart",
+   "ask": "How do shops tell past buyers about a bundle?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.2,
+    "partner": 2976.0,
+    "ours": -52560.0
+   }
+  },
+  {
+   "name": "BON Loyalty",
+   "kind": "Loyalty",
+   "relation": "open",
+   "shops": 122,
+   "big": 111,
+   "india_share": 0.0692,
+   "year_ago": 166,
+   "warning": null,
+   "offer": "Points balance and reward reminders on WhatsApp",
+   "ask": "How do members find out they have points to spend?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.2,
+    "partner": 2928.0,
+    "ours": -52680.0
+   }
+  },
+  {
+   "name": "Instamojo",
+   "kind": "Payments",
+   "relation": "open",
+   "shops": 69,
+   "big": 60,
+   "india_share": 0.9718,
+   "year_ago": 111,
+   "warning": null,
+   "offer": "A payment link inside the message that recovers a cart",
+   "ask": "What happens to a buyer whose payment fails?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.1,
+    "partner": 1656.0,
+    "ours": -55860.0
+   }
+  },
+  {
+   "name": "AfterShip Returns Center",
+   "kind": "Returns",
+   "relation": "open",
+   "shops": 55,
+   "big": 47,
+   "india_share": 0.0777,
+   "year_ago": 72,
+   "warning": null,
+   "offer": "Return status and exchange offers on WhatsApp",
+   "ask": "How many returns turn into an exchange?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.1,
+    "partner": 1320.0,
+    "ours": -56700.0
+   }
+  },
+  {
+   "name": "GemPages",
+   "kind": "Page design",
+   "relation": "open",
+   "shops": 51,
+   "big": 41,
+   "india_share": 0.0497,
+   "year_ago": 93,
+   "warning": null,
+   "offer": "Landing pages with a WhatsApp chat start built in",
+   "ask": "What do shops do with visitors who leave a landing page?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.1,
+    "partner": 1224.0,
+    "ours": -56940.0
+   }
+  },
+  {
+   "name": "ReturnGO",
+   "kind": "Returns",
+   "relation": "open",
+   "shops": 51,
+   "big": 45,
+   "india_share": 0.0853,
+   "year_ago": 123,
+   "warning": {
+    "month": "2026-09",
+    "was": 184,
+    "now": 51
+   },
+   "offer": "Return status and exchange offers on WhatsApp",
+   "ask": "How many returns turn into an exchange?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.1,
+    "partner": 1224.0,
+    "ours": -56940.0
+   }
+  },
+  {
+   "name": "Juspay",
+   "kind": "Payments",
+   "relation": "open",
+   "shops": 20,
+   "big": 17,
+   "india_share": 1.0,
+   "year_ago": 26,
+   "warning": null,
+   "offer": "A failed payment starts a friendly retry message",
+   "ask": "What happens to a buyer whose payment fails?",
+   "walk_away": null,
+   "deal": {
+    "signups": 0.0,
+    "partner": 480.0,
+    "ours": -58800.0
+   }
+  },
+  {
+   "name": "BiteSpeed",
+   "kind": "Messaging",
+   "relation": "self",
+   "shops": 5,
+   "big": 5,
+   "india_share": 0.2778,
+   "year_ago": 13,
+   "warning": null
+  }
+ ],
+ "tests": [
+  {
+   "from": "2023-11",
+   "to": "2024-11",
+   "partners": 30,
+   "later": {
+    "biggest": 22019,
+    "gained": 20864,
+    "fastest": 2747,
+    "random": 6086
+   },
+   "best": 22176,
+   "picked": {
+    "biggest": [
+     "Judge.me",
+     "Razorpay",
+     "Smile",
+     "GoAffPro",
+     "Kiwi Sizing"
+    ],
+    "gained": [
+     "Judge.me",
+     "Razorpay",
+     "Tyslo EasySell",
+     "Kiwi Sizing",
+     "GoAffPro"
+    ],
+    "fastest": [
+     "Tyslo EasySell",
+     "Fast Bundle",
+     "Fera",
+     "Seal Subscriptions",
+     "Kiwi Sizing"
+    ]
+   }
+  },
+  {
+   "from": "2024-11",
+   "to": "2025-11",
+   "partners": 33,
+   "later": {
+    "biggest": 21064,
+    "gained": 19254,
+    "fastest": 17234,
+    "random": 5031
+   },
+   "best": 21064,
+   "picked": {
+    "biggest": [
+     "Judge.me",
+     "Razorpay",
+     "GoAffPro",
+     "Smile",
+     "Swym Wishlist Plus"
+    ],
+    "gained": [
+     "Judge.me",
+     "Razorpay",
+     "GoAffPro",
+     "Fast Bundle",
+     "Seal Subscriptions"
+    ],
+    "fastest": [
+     "Judge.me",
+     "Fast Bundle",
+     "Seal Subscriptions",
+     "Razorpay",
+     "BON Loyalty"
+    ]
+   }
+  },
+  {
+   "from": "2025-11",
+   "to": "2026-11",
+   "partners": 33,
+   "later": {
+    "biggest": 31414,
+    "gained": 12086,
+    "fastest": 10160,
+    "random": 5232
+   },
+   "best": 31414,
+   "picked": {
+    "biggest": [
+     "Judge.me",
+     "Razorpay",
+     "GoAffPro",
+     "Smile",
+     "Swym Wishlist Plus"
+    ],
+    "gained": [
+     "Razorpay",
+     "Okendo",
+     "GoAffPro",
+     "Fast Bundle",
+     "Seal Subscriptions"
+    ],
+    "fastest": [
+     "Okendo",
+     "Razorpay",
+     "Fast Bundle",
+     "Seal Subscriptions",
+     "BON Loyalty"
+    ]
+   }
+  }
+ ],
+ "totals": {
+  "biggest": 74497,
+  "gained": 52204,
+  "fastest": 30141,
+  "random": 16349,
+  "best": 74654
+ },
+ "without": {
+  "names": [
+   "Judge.me",
+   "Razorpay"
+  ],
+  "biggest": 22305,
+  "gained": 15159,
+  "fastest": 7600,
+  "random": 9558,
+  "best": 22632
+ },
+ "bad_month": {
+  "month": "2024-08",
+  "fell": 23,
+  "of": 34
+ },
+ "self": {
+  "name": "BiteSpeed",
+  "kind": "Messaging",
+  "relation": "self",
+  "shops": 5,
+  "big": 5,
+  "india_share": 0.2778,
+  "year_ago": 13,
+  "warning": null
+ },
+ "fewest_shops": 1000.0,
+ "deal": {
+  "hear": 0.1,
+  "reply": 0.08,
+  "close": 0.25,
+  "fee": 5000,
+  "stay": 12,
+  "margin": 0.7,
+  "setup": 60000,
+  "share": 0.2,
+  "share_months": 12
+ }
+}
