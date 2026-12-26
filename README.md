@@ -1,5 +1,7 @@
 # Open Doors: a partner desk
 
+> **Which partners should you approach first?** The biggest, not the fastest growing. A year later they had 2.5 times the shops.
+
 **Which five companies should a partnerships intern at BiteSpeed approach first, what should the first message say, and what terms are worth agreeing?** This project answers that with four years of public counts of the tools that online shops use.
 
 **[Walk through the doors](https://harshpaswanpro.github.io/open-doors-partner-desk/)** (works on a phone too)
@@ -91,3 +93,5 @@ To add a partner, add one line to [data/partners.csv](data/partners.csv) and run
 Monthly technology counts from the [HTTP Archive](https://httparchive.org) technology report. Facts about BiteSpeed come from [bitespeed.co](https://www.bitespeed.co).
 
 This is an independent student project, built with AI assistance. It is not connected with BiteSpeed or any company named here.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
